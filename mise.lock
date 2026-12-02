@@ -3,50 +3,50 @@
 lockfile_version = 3
 
 [[tools.gam]]
-version = "7.52.05"
+version = "7.53.02"
 backend = "github:GAM-team/GAM"
 specifiers = ["latest"]
 
 [tools.gam."platforms.linux-arm64"]
-checksum = "sha256:2499a9ee12691159e04526a9d042a5d2de3df437d6ab6edfb70eb2e9dcd5cdaf"
-url = "https://github.com/GAM-team/GAM/releases/download/v7.52.05/gam-7.52.05-linux-arm64-legacy.tar.xz"
-url_api = "https://api.github.com/repos/GAM-team/GAM/releases/assets/769421502"
+checksum = "sha256:bce1687c04da91d68fc2ac799b30bf06d5aa71d9dc8e28c369112e97b3f320f5"
+url = "https://github.com/GAM-team/GAM/releases/download/v7.53.02/gam-7.53.02-linux-arm64-legacy.tar.xz"
+url_api = "https://api.github.com/repos/GAM-team/GAM/releases/assets/818887188"
 provenance = "github-attestations"
 
 [tools.gam."platforms.linux-arm64-musl"]
-checksum = "sha256:2499a9ee12691159e04526a9d042a5d2de3df437d6ab6edfb70eb2e9dcd5cdaf"
-url = "https://github.com/GAM-team/GAM/releases/download/v7.52.05/gam-7.52.05-linux-arm64-legacy.tar.xz"
-url_api = "https://api.github.com/repos/GAM-team/GAM/releases/assets/769421502"
+checksum = "sha256:bce1687c04da91d68fc2ac799b30bf06d5aa71d9dc8e28c369112e97b3f320f5"
+url = "https://github.com/GAM-team/GAM/releases/download/v7.53.02/gam-7.53.02-linux-arm64-legacy.tar.xz"
+url_api = "https://api.github.com/repos/GAM-team/GAM/releases/assets/818887188"
 provenance = "github-attestations"
 
 [tools.gam."platforms.linux-x64"]
-checksum = "sha256:89e3d3703056cdf756e79efd8e73fa1d020f69d95c3661d69c17bae77bd03320"
-url = "https://github.com/GAM-team/GAM/releases/download/v7.52.05/gam-7.52.05-linux-x86_64-legacy.tar.xz"
-url_api = "https://api.github.com/repos/GAM-team/GAM/releases/assets/769421508"
+checksum = "sha256:e8ca6c149407b11c2eb92400c9defd890e83a923daa2840a66c50c2441d326d3"
+url = "https://github.com/GAM-team/GAM/releases/download/v7.53.02/gam-7.53.02-linux-x86_64-legacy.tar.xz"
+url_api = "https://api.github.com/repos/GAM-team/GAM/releases/assets/818887276"
 provenance = "github-attestations"
 
 [tools.gam."platforms.linux-x64-musl"]
-checksum = "sha256:89e3d3703056cdf756e79efd8e73fa1d020f69d95c3661d69c17bae77bd03320"
-url = "https://github.com/GAM-team/GAM/releases/download/v7.52.05/gam-7.52.05-linux-x86_64-legacy.tar.xz"
-url_api = "https://api.github.com/repos/GAM-team/GAM/releases/assets/769421508"
+checksum = "sha256:e8ca6c149407b11c2eb92400c9defd890e83a923daa2840a66c50c2441d326d3"
+url = "https://github.com/GAM-team/GAM/releases/download/v7.53.02/gam-7.53.02-linux-x86_64-legacy.tar.xz"
+url_api = "https://api.github.com/repos/GAM-team/GAM/releases/assets/818887276"
 provenance = "github-attestations"
 
 [tools.gam."platforms.macos-arm64"]
-checksum = "sha256:34e51a10dd27e11035438688a388edecc14596043b72020b7f5d8c4c01746b0b"
-url = "https://github.com/GAM-team/GAM/releases/download/v7.52.05/gam-7.52.05-macos15.8-arm64.tar.xz"
-url_api = "https://api.github.com/repos/GAM-team/GAM/releases/assets/769421513"
+checksum = "sha256:7b829fce402cd420f35d8c671900921e01da0fd9ccdf91ede9ee31567bfc34e4"
+url = "https://github.com/GAM-team/GAM/releases/download/v7.53.02/gam-7.53.02-macos15.8-arm64.tar.xz"
+url_api = "https://api.github.com/repos/GAM-team/GAM/releases/assets/818887287"
 provenance = "github-attestations"
 
 [tools.gam."platforms.macos-x64"]
-checksum = "sha256:87b2e371fb7ecee00c5b743faf62347e560fc1c4c1177207e838490fe1f486c2"
-url = "https://github.com/GAM-team/GAM/releases/download/v7.52.05/gam-7.52.05-macos15.7-x86_64.tar.xz"
-url_api = "https://api.github.com/repos/GAM-team/GAM/releases/assets/769421510"
+checksum = "sha256:ef3674ff36f6e70245b1b7a3790d8ff681dba79e3b8b541e2dd04cc1a6e2a8cf"
+url = "https://github.com/GAM-team/GAM/releases/download/v7.53.02/gam-7.53.02-macos15.7-x86_64.tar.xz"
+url_api = "https://api.github.com/repos/GAM-team/GAM/releases/assets/818887278"
 provenance = "github-attestations"
 
 [tools.gam."platforms.windows-x64"]
-checksum = "sha256:d277798c39097369f87b5717b6464de4b4854d4a65a46913e9d1e4eea2d8d400"
-url = "https://github.com/GAM-team/GAM/releases/download/v7.52.05/gam-7.52.05-windows-x86_64.zip"
-url_api = "https://api.github.com/repos/GAM-team/GAM/releases/assets/769421511"
+checksum = "sha256:8ec56917c8ef2299ca2a65b037774e34f55efcf615b3de7cc1d10dc8cbfaa39f"
+url = "https://github.com/GAM-team/GAM/releases/download/v7.53.02/gam-7.53.02-windows-x86_64.zip"
+url_api = "https://api.github.com/repos/GAM-team/GAM/releases/assets/818887439"
 provenance = "github-attestations"
 
 [[tools.shellcheck]]
